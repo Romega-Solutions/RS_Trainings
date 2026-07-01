@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import TrainingHomePage from "@/components/training/training-home-page";
 
 export default function RootPage() {
-  redirect("/home");
+  return <TrainingHomePage />;
 }

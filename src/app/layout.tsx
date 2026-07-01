@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OPENCLAW",
+  title: "Romega Training",
   description:
-    "OPENCLAW helps teams run high-precision operations with clear visibility, tighter coordination, and faster execution.",
+    "Romega Solutions training hub for internal enablement, AI workflows, and practical team playbooks.",
 };
 
 export default function RootLayout({

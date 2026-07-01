@@ -1,5 +1,5 @@
-import OpenClawPage from "@/components/training/openclaw-page";
+import TrainingHomePage from "@/components/training/training-home-page";
 
 export default function HomePage() {
-  return <OpenClawPage />;
+  return <TrainingHomePage />;
 }
