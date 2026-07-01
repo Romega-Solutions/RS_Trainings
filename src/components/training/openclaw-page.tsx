@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useInView, type TargetAndTransition, Variants } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import { ThemeToggle } from "@/components/theme-provider";
 
 const slideDate = "April 16, 2026, 10-11 PM PH Time";
@@ -1612,6 +1613,13 @@ export default function OpenClawPage() {
             </p>
           </div>
           <div className="flex items-center gap-4">
+            <Link
+              href="/home"
+              className="rounded-md border px-3 py-2 text-sm font-semibold transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              style={{ borderColor: "var(--card-border)", color: "var(--text-body)" }}
+            >
+              Training Home
+            </Link>
             <p className="hidden text-sm sm:block" style={{ color: "var(--text-faintest)" }}>
               3 acts · {slides.length} slides
             </p>
